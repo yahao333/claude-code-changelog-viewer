@@ -1,0 +1,5 @@
+{
+  "name": "Claude Code Changelog Viewer",
+  "description": "A clean web application to view and track changes in the Claude Code project.",
+  "requestFramePermissions": []
+}
